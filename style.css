@@ -1,0 +1,46 @@
+/* General Page Styles */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 20px;
+  background-color: #f0f8ff;
+  color: #333;
+}
+
+/* Headings */
+h1 {
+  color: #006400;
+}
+
+h2 {
+  color: #2e8b57;
+  margin-top: 20px;
+}
+
+/* Images */
+img {
+  width: 300px;
+  height: auto;
+  margin: 10px;
+  border-radius: 10px;
+  box-shadow: 2px 2px 5px #888888;
+}
+
+/* Centered Image */
+.center-image {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Lists */
+ul {
+  background-color: #e0f7fa;
+  padding: 15px;
+  border-radius: 8px;
+  list-style-type: square;
+}
+
+li {
+  margin-bottom: 20px;
+}
